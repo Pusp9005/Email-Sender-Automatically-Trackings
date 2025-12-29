@@ -1,0 +1,1045 @@
+2025-06-24 17:15:59,044 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-24 17:15:59,047 - DEBUG - __main__ - Tracking database initialized
+2025-06-24 17:15:59,056 - INFO - __main__ - Tracking server started on port 5000
+2025-06-24 17:15:59,072 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-24 17:15:59,099 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.57:5000
+2025-06-24 17:15:59,099 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-24 17:15:59,588 - INFO - __main__ - Pixel hit received for email ID: None
+2025-06-24 17:15:59,590 - INFO - werkzeug - 192.168.1.57 - - [24/Jun/2025 17:15:59] "GET /pixel HTTP/1.1" 200 -
+2025-06-24 17:15:59,591 - DEBUG - urllib3.connectionpool - http://192.168.1.57:5000 "GET /pixel HTTP/1.1" 200 43
+2025-06-24 17:16:38,118 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-24 17:16:38,123 - INFO - __main__ - Pixel hit received for email ID: None
+2025-06-24 17:16:38,124 - INFO - werkzeug - 192.168.1.57 - - [24/Jun/2025 17:16:38] "GET /pixel HTTP/1.1" 200 -
+2025-06-24 17:16:38,125 - DEBUG - urllib3.connectionpool - http://192.168.1.57:5000 "GET /pixel HTTP/1.1" 200 43
+2025-06-24 17:16:38,127 - DEBUG - __main__ - Generated tracking pixel for email_id: e961db5d-0dbb-4af6-80ad-4a71a4723208
+2025-06-24 17:16:46,322 - INFO - __main__ - Sending email to kumarkumrendra4721@gmail.com with tracking ID e961db5d-0dbb-4af6-80ad-4a71a4723208, subject: subject testing
+2025-06-24 17:16:46,347 - DEBUG - __main__ - Inserted tracking record for email_id: e961db5d-0dbb-4af6-80ad-4a71a4723208
+2025-06-24 17:16:55,792 - INFO - __main__ - Successfully sent email to kumarkumrendra4721@gmail.com
+2025-06-24 17:21:07,003 - DEBUG - __main__ - Tracking data loaded
+2025-06-24 17:22:19,043 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-24 17:22:19,046 - DEBUG - __main__ - Tracking database initialized
+2025-06-24 17:22:19,054 - INFO - __main__ - Tracking server started on port 5000
+2025-06-24 17:22:19,071 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-24 17:22:19,096 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.57:5000
+2025-06-24 17:22:19,096 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-24 17:22:19,598 - INFO - __main__ - Pixel hit received for email ID: None
+2025-06-24 17:22:19,600 - INFO - werkzeug - 192.168.1.57 - - [24/Jun/2025 17:22:19] "GET /pixel HTTP/1.1" 200 -
+2025-06-24 17:22:19,602 - DEBUG - urllib3.connectionpool - http://192.168.1.57:5000 "GET /pixel HTTP/1.1" 200 43
+2025-06-24 17:22:42,657 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-24 17:22:42,664 - INFO - __main__ - Pixel hit received for email ID: None
+2025-06-24 17:22:42,664 - INFO - werkzeug - 192.168.1.57 - - [24/Jun/2025 17:22:42] "GET /pixel HTTP/1.1" 200 -
+2025-06-24 17:22:42,665 - DEBUG - urllib3.connectionpool - http://192.168.1.57:5000 "GET /pixel HTTP/1.1" 200 43
+2025-06-24 17:22:42,666 - DEBUG - __main__ - Generated tracking pixel for email_id: f18597dd-8031-4c58-be49-3222fa68fbad
+2025-06-24 17:22:42,667 - INFO - __main__ - Sending email to pusprajtripathi2@gmail.com with tracking ID f18597dd-8031-4c58-be49-3222fa68fbad, subject: fdsfsdf
+2025-06-24 17:22:42,687 - DEBUG - __main__ - Inserted tracking record for email_id: f18597dd-8031-4c58-be49-3222fa68fbad
+2025-06-24 17:22:46,310 - INFO - __main__ - Successfully sent email to pusprajtripathi2@gmail.com
+2025-06-24 17:25:39,151 - DEBUG - __main__ - Tracking data loaded
+2025-06-24 17:26:11,188 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-24 17:26:11,194 - INFO - __main__ - Pixel hit received for email ID: None
+2025-06-24 17:26:11,195 - INFO - werkzeug - 192.168.1.57 - - [24/Jun/2025 17:26:11] "GET /pixel HTTP/1.1" 200 -
+2025-06-24 17:26:11,196 - DEBUG - urllib3.connectionpool - http://192.168.1.57:5000 "GET /pixel HTTP/1.1" 200 43
+2025-06-24 17:26:11,197 - DEBUG - __main__ - Generated tracking pixel for email_id: 95732684-ccce-4d3f-94c5-2b13cfec666f
+2025-06-24 17:26:11,198 - INFO - __main__ - Sending email to pusprajtripathi2@gmail.com with tracking ID 95732684-ccce-4d3f-94c5-2b13cfec666f, subject: fdsfsdf
+2025-06-24 17:26:11,214 - DEBUG - __main__ - Inserted tracking record for email_id: 95732684-ccce-4d3f-94c5-2b13cfec666f
+2025-06-24 17:26:15,721 - INFO - __main__ - Successfully sent email to pusprajtripathi2@gmail.com
+2025-06-24 17:28:47,404 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-24 17:28:47,409 - DEBUG - __main__ - Tracking database initialized
+2025-06-24 17:28:47,420 - INFO - __main__ - Tracking server started on port 5000
+2025-06-24 17:28:47,440 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-24 17:28:47,463 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.57:5000
+2025-06-24 17:28:47,463 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-24 17:28:47,955 - INFO - __main__ - Pixel hit received for email ID: None
+2025-06-24 17:28:47,958 - INFO - werkzeug - 192.168.1.57 - - [24/Jun/2025 17:28:47] "GET /pixel HTTP/1.1" 200 -
+2025-06-24 17:28:47,959 - DEBUG - urllib3.connectionpool - http://192.168.1.57:5000 "GET /pixel HTTP/1.1" 200 43
+2025-06-24 17:29:25,936 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-24 17:29:25,942 - INFO - __main__ - Pixel hit received for email ID: None
+2025-06-24 17:29:25,943 - INFO - werkzeug - 192.168.1.57 - - [24/Jun/2025 17:29:25] "GET /pixel HTTP/1.1" 200 -
+2025-06-24 17:29:25,944 - DEBUG - urllib3.connectionpool - http://192.168.1.57:5000 "GET /pixel HTTP/1.1" 200 43
+2025-06-24 17:29:25,946 - DEBUG - __main__ - Generated tracking pixel for email_id: 4ab5b24b-6d24-4744-91b8-4c943c4f5df3
+2025-06-24 17:29:25,947 - INFO - __main__ - Sending email to pusprajtripathi2@gmail.com with tracking ID 4ab5b24b-6d24-4744-91b8-4c943c4f5df3, subject: test subject send
+2025-06-24 17:29:25,967 - DEBUG - __main__ - Inserted tracking record for email_id: 4ab5b24b-6d24-4744-91b8-4c943c4f5df3
+2025-06-24 17:29:30,898 - INFO - __main__ - Successfully sent email to pusprajtripathi2@gmail.com
+2025-06-24 17:31:51,711 - INFO - __main__ - Pixel hit received for email ID: f18597dd-8031-4c58-be49-3222fa68fbad
+2025-06-24 17:31:51,734 - INFO - __main__ - Email with ID f18597dd-8031-4c58-be49-3222fa68fbad marked as opened at 2025-06-24T17:31:51.717465
+2025-06-24 17:31:51,736 - INFO - werkzeug - 192.168.1.57 - - [24/Jun/2025 17:31:51] "GET /pixel?id=f18597dd-8031-4c58-be49-3222fa68fbad HTTP/1.1" 200 -
+2025-06-24 17:34:18,316 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-24 17:34:18,325 - INFO - __main__ - Pixel hit received for email ID: None
+2025-06-24 17:34:18,327 - INFO - werkzeug - 192.168.1.57 - - [24/Jun/2025 17:34:18] "GET /pixel HTTP/1.1" 200 -
+2025-06-24 17:34:18,329 - DEBUG - urllib3.connectionpool - http://192.168.1.57:5000 "GET /pixel HTTP/1.1" 200 43
+2025-06-24 17:34:18,331 - DEBUG - __main__ - Generated tracking pixel for email_id: 69cbf6e5-7593-4f20-b286-bd3612a0366b
+2025-06-24 17:34:18,332 - INFO - __main__ - Sending email to pusprajtripathi2@gmail.com with tracking ID 69cbf6e5-7593-4f20-b286-bd3612a0366b, subject: test subject send
+2025-06-24 17:34:18,356 - DEBUG - __main__ - Inserted tracking record for email_id: 69cbf6e5-7593-4f20-b286-bd3612a0366b
+2025-06-24 17:34:25,179 - INFO - __main__ - Successfully sent email to pusprajtripathi2@gmail.com
+2025-06-24 17:37:36,511 - DEBUG - __main__ - Tracking data loaded
+2025-06-24 17:39:49,684 - INFO - __main__ - Pixel hit received for email ID: 69cbf6e5-7593-4f20-b286-bd3612a0366b
+2025-06-24 17:39:49,701 - INFO - __main__ - Email with ID 69cbf6e5-7593-4f20-b286-bd3612a0366b marked as opened at 2025-06-24T17:39:49.687051
+2025-06-24 17:39:49,704 - INFO - werkzeug - 192.168.1.57 - - [24/Jun/2025 17:39:49] "GET /pixel?id=69cbf6e5-7593-4f20-b286-bd3612a0366b HTTP/1.1" 200 -
+2025-06-24 17:40:01,638 - DEBUG - __main__ - Tracking data loaded
+2025-06-24 17:42:45,271 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-24 17:42:45,276 - INFO - __main__ - Pixel hit received for email ID: None
+2025-06-24 17:42:45,278 - INFO - werkzeug - 192.168.1.57 - - [24/Jun/2025 17:42:45] "GET /pixel HTTP/1.1" 200 -
+2025-06-24 17:42:45,279 - DEBUG - urllib3.connectionpool - http://192.168.1.57:5000 "GET /pixel HTTP/1.1" 200 43
+2025-06-24 17:42:45,280 - DEBUG - __main__ - Generated tracking pixel for email_id: 6fff216b-43d4-425e-b885-257821d97e48
+2025-06-24 17:42:45,281 - INFO - __main__ - Sending email to kumarkumrendra4721@gmail.com with tracking ID 6fff216b-43d4-425e-b885-257821d97e48, subject: test subject send
+2025-06-24 17:42:45,301 - DEBUG - __main__ - Inserted tracking record for email_id: 6fff216b-43d4-425e-b885-257821d97e48
+2025-06-24 17:42:49,933 - INFO - __main__ - Successfully sent email to kumarkumrendra4721@gmail.com
+2025-06-24 17:44:35,427 - INFO - __main__ - Pixel hit received for email ID: 6fff216b-43d4-425e-b885-257821d97e48
+2025-06-24 17:44:35,448 - INFO - __main__ - Email with ID 6fff216b-43d4-425e-b885-257821d97e48 marked as opened at 2025-06-24T17:44:35.430042
+2025-06-24 17:44:35,450 - INFO - werkzeug - 192.168.1.40 - - [24/Jun/2025 17:44:35] "GET /pixel?id=6fff216b-43d4-425e-b885-257821d97e48 HTTP/1.1" 200 -
+2025-06-24 17:44:35,831 - INFO - werkzeug - 192.168.1.40 - - [24/Jun/2025 17:44:35] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-24 17:45:10,179 - DEBUG - __main__ - Tracking data loaded
+2025-06-24 17:47:05,651 - DEBUG - __main__ - Tracking data loaded
+2025-06-24 17:50:25,948 - DEBUG - __main__ - Tracking data loaded
+2025-06-24 23:18:32,908 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-24 23:18:32,927 - DEBUG - __main__ - Tracking database initialized
+2025-06-24 23:18:32,932 - INFO - __main__ - Tracking server started on port 5000
+2025-06-24 23:18:32,943 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-24 23:18:32,969 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.20:5000
+2025-06-24 23:18:32,969 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-24 23:18:34,946 - WARNING - __main__ - Tracking server not reachable, disabling tracking
+2025-06-24 23:18:52,477 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-24 23:18:52,480 - DEBUG - __main__ - Tracking database initialized
+2025-06-24 23:18:52,485 - INFO - __main__ - Tracking server started on port 5000
+2025-06-24 23:18:52,494 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-24 23:18:52,521 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.20:5000
+2025-06-24 23:18:52,522 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-24 23:18:54,498 - WARNING - __main__ - Tracking server not reachable, disabling tracking
+2025-06-24 23:19:00,284 - DEBUG - __main__ - Tracking data loaded
+2025-06-24 23:19:13,587 - DEBUG - __main__ - Tracking data refreshed
+2025-06-24 23:19:15,106 - DEBUG - __main__ - Tracking data refreshed
+2025-06-24 23:19:15,274 - DEBUG - __main__ - Tracking data refreshed
+2025-06-24 23:19:15,450 - DEBUG - __main__ - Tracking data refreshed
+2025-06-24 23:19:15,644 - DEBUG - __main__ - Tracking data refreshed
+2025-06-24 23:19:15,868 - DEBUG - __main__ - Tracking data refreshed
+2025-06-24 23:19:36,303 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-24 23:19:36,304 - DEBUG - __main__ - Tracking database initialized
+2025-06-24 23:19:36,310 - INFO - __main__ - Tracking server started on port 5000
+2025-06-24 23:19:36,318 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-24 23:19:36,338 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.20:5000
+2025-06-24 23:19:36,338 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-24 23:19:38,330 - WARNING - __main__ - Tracking server not reachable, disabling tracking
+2025-06-24 23:50:37,852 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-24 23:50:37,856 - DEBUG - __main__ - Tracking database initialized
+2025-06-24 23:50:37,861 - INFO - __main__ - Tracking server started on port 5000
+2025-06-24 23:50:37,870 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-24 23:50:37,895 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.20:5000
+2025-06-24 23:50:37,896 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-24 23:50:39,875 - WARNING - __main__ - Tracking server not reachable, disabling tracking
+2025-06-24 23:50:53,117 - DEBUG - __main__ - Tracking data loaded
+2025-06-24 23:52:37,181 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-24 23:52:37,184 - DEBUG - __main__ - Tracking database initialized
+2025-06-24 23:52:37,195 - INFO - __main__ - Tracking server started on port 5000
+2025-06-24 23:52:37,217 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-24 23:52:37,241 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.20:5000
+2025-06-24 23:52:37,241 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-24 23:52:39,236 - WARNING - __main__ - Tracking server not reachable, disabling tracking
+2025-06-24 23:53:53,723 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-24 23:53:53,726 - DEBUG - __main__ - Tracking database initialized
+2025-06-24 23:53:53,739 - INFO - __main__ - Tracking server started on port 5000
+2025-06-24 23:53:53,759 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-24 23:53:53,786 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.20:5000
+2025-06-24 23:53:53,787 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-24 23:53:55,777 - WARNING - __main__ - Tracking server not reachable, disabling tracking
+2025-06-24 23:57:57,640 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-24 23:57:57,645 - DEBUG - __main__ - Tracking database initialized
+2025-06-24 23:57:57,654 - INFO - __main__ - Tracking server started on port 5000
+2025-06-24 23:57:57,675 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-24 23:57:57,707 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.20:5000
+2025-06-24 23:57:57,707 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-24 23:57:59,697 - WARNING - __main__ - Tracking server not reachable, disabling tracking
+2025-06-25 00:01:42,093 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-25 00:01:42,096 - DEBUG - __main__ - Tracking database initialized
+2025-06-25 00:01:42,108 - INFO - __main__ - Tracking server started on port 5000
+2025-06-25 00:01:42,131 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-25 00:01:58,859 - WARNING - __main__ - Tracking server not reachable, disabling tracking
+2025-06-25 00:03:40,235 - DEBUG - __main__ - Tracking disabled, no pixel generated
+2025-06-25 00:03:40,237 - INFO - __main__ - Sending email to puspsiddhtripathi9005@gmail.com with tracking ID dd19f189-0871-46b8-be0b-0ad0dc4bd132, subject: hello
+2025-06-25 00:03:40,254 - DEBUG - __main__ - Inserted tracking record for email_id: dd19f189-0871-46b8-be0b-0ad0dc4bd132
+2025-06-25 00:03:44,149 - INFO - __main__ - Successfully sent email to puspsiddhtripathi9005@gmail.com
+2025-06-25 00:04:27,582 - DEBUG - __main__ - Tracking data loaded
+2025-06-25 00:04:37,224 - DEBUG - __main__ - Tracking data refreshed
+2025-06-25 18:01:15,236 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-25 18:01:15,248 - DEBUG - __main__ - Tracking database initialized
+2025-06-25 18:01:15,258 - INFO - __main__ - Tracking server started on port 5000
+2025-06-25 18:01:15,276 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-25 18:01:15,297 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.20:5000
+2025-06-25 18:01:15,297 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-25 18:01:17,283 - WARNING - __main__ - Tracking server not reachable, disabling tracking
+2025-06-25 18:01:24,430 - DEBUG - __main__ - Tracking data loaded
+2025-06-25 18:10:09,541 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-25 18:10:09,546 - DEBUG - __main__ - Tracking database initialized
+2025-06-25 18:10:09,552 - INFO - __main__ - Tracking server started on port 5000
+2025-06-25 18:10:09,571 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-25 18:10:09,595 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.20:5000
+2025-06-25 18:10:09,595 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-25 18:10:11,576 - WARNING - __main__ - Tracking server not reachable, disabling tracking
+2025-06-25 18:11:33,981 - DEBUG - __main__ - Tracking data loaded
+2025-06-25 18:12:48,731 - DEBUG - __main__ - Mode toggled to multiple
+2025-06-25 18:13:16,653 - DEBUG - __main__ - No file selected in search_csv
+2025-06-25 18:13:27,462 - DEBUG - __main__ - Status updated: Total=0, Sent=0, Failed=0, Left=0
+2025-06-25 18:13:27,463 - DEBUG - __main__ - Mode toggled to single
+2025-06-25 18:14:14,076 - DEBUG - __main__ - Tracking disabled, no pixel generated
+2025-06-25 18:14:14,076 - INFO - __main__ - Sending email to dheerajm047@gmail.com with tracking ID 56ce2bf7-4d7a-449b-8041-b39d2a7257c3, subject: hii
+2025-06-25 18:14:14,093 - DEBUG - __main__ - Inserted tracking record for email_id: 56ce2bf7-4d7a-449b-8041-b39d2a7257c3
+2025-06-25 18:14:19,006 - INFO - __main__ - Successfully sent email to dheerajm047@gmail.com
+2025-06-25 18:18:39,168 - DEBUG - __main__ - Tracking data refreshed
+2025-06-25 18:19:17,947 - DEBUG - __main__ - Tracking data refreshed
+2025-06-25 18:19:18,978 - DEBUG - __main__ - Tracking data refreshed
+2025-06-25 18:19:19,150 - DEBUG - __main__ - Tracking data refreshed
+2025-06-25 18:19:19,365 - DEBUG - __main__ - Tracking data refreshed
+2025-06-25 20:48:02,338 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-25 20:48:02,351 - DEBUG - __main__ - Tracking database initialized
+2025-06-25 20:48:02,361 - INFO - __main__ - Tracking server started on port 5000
+2025-06-25 20:48:02,382 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-25 20:48:02,413 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.20:5000
+2025-06-25 20:48:02,415 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-25 20:48:04,392 - WARNING - __main__ - Tracking server not reachable, disabling tracking
+2025-06-25 20:50:03,598 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-25 20:50:03,625 - DEBUG - __main__ - Tracking database initialized
+2025-06-25 20:50:03,629 - INFO - __main__ - Tracking server started on port 5000
+2025-06-25 20:50:03,635 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-25 20:50:03,684 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.20:5000
+2025-06-25 20:50:03,685 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-25 20:50:05,638 - WARNING - __main__ - Tracking server not reachable, disabling tracking
+2025-06-25 20:55:15,476 - DEBUG - __main__ - Tracking disabled, no pixel generated
+2025-06-25 20:55:15,477 - INFO - __main__ - Sending email to dheerajm047@gmail.com with tracking ID 668066f5-e507-4a19-9e76-4388c2a288e2, subject: hello
+2025-06-25 20:55:15,489 - DEBUG - __main__ - Inserted tracking record for email_id: 668066f5-e507-4a19-9e76-4388c2a288e2
+2025-06-25 20:55:23,670 - INFO - __main__ - Successfully sent email to dheerajm047@gmail.com
+2025-06-25 21:05:31,991 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-25 21:05:31,995 - DEBUG - __main__ - Tracking database initialized
+2025-06-25 21:05:31,998 - INFO - __main__ - Tracking server started on port 5000
+2025-06-25 21:05:32,003 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-25 21:05:32,026 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.20:5000
+2025-06-25 21:05:32,026 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-25 21:05:34,011 - WARNING - __main__ - Tracking server not reachable, disabling tracking
+2025-06-25 21:08:37,427 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-25 21:08:37,427 - DEBUG - __main__ - Tracking database initialized
+2025-06-25 21:08:37,427 - INFO - __main__ - Tracking server started on port 5000
+2025-06-25 21:08:37,438 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 192.168.1.57:5000
+2025-06-25 21:08:37,458 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.20:5000
+2025-06-25 21:08:37,458 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-25 21:08:39,443 - WARNING - __main__ - Tracking server not reachable, disabling tracking
+2025-06-25 21:16:24,188 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-25 21:16:24,191 - DEBUG - __main__ - Tracking database initialized
+2025-06-25 21:16:24,195 - INFO - __main__ - Tracking server started on port 5000
+2025-06-25 21:16:24,204 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-06-25 21:16:24,230 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.20:5000
+2025-06-25 21:16:24,230 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-25 21:16:24,710 - INFO - __main__ - Pixel hit received for email ID: None
+2025-06-25 21:16:24,711 - INFO - werkzeug - 127.0.0.1 - - [25/Jun/2025 21:16:24] "GET /pixel HTTP/1.1" 200 -
+2025-06-25 21:16:24,711 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-06-25 21:17:07,372 - DEBUG - __main__ - No file selected in add_attachment
+2025-06-25 21:17:09,418 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-06-25 21:17:09,434 - INFO - __main__ - Pixel hit received for email ID: None
+2025-06-25 21:17:09,434 - INFO - werkzeug - 127.0.0.1 - - [25/Jun/2025 21:17:09] "GET /pixel HTTP/1.1" 200 -
+2025-06-25 21:17:09,434 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-06-25 21:17:09,434 - DEBUG - __main__ - Generated tracking pixel for email_id: 178943e6-6d56-41ea-80b5-bf6342a99ecf
+2025-06-25 21:17:09,438 - INFO - __main__ - Sending email to puspsiddhtripathi2@gmail.com with tracking ID 178943e6-6d56-41ea-80b5-bf6342a99ecf, subject: how are you
+2025-06-25 21:17:09,458 - DEBUG - __main__ - Inserted tracking record for email_id: 178943e6-6d56-41ea-80b5-bf6342a99ecf
+2025-06-25 21:17:13,897 - INFO - __main__ - Successfully sent email to puspsiddhtripathi2@gmail.com
+2025-06-25 21:19:29,175 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-25 21:19:29,179 - DEBUG - __main__ - Tracking database initialized
+2025-06-25 21:19:29,183 - INFO - __main__ - Tracking server started on port 5000
+2025-06-25 21:19:29,191 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-06-25 21:19:29,217 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.20:5000
+2025-06-25 21:19:29,217 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-25 21:19:29,706 - INFO - __main__ - Pixel hit received for email ID: None
+2025-06-25 21:19:29,707 - INFO - werkzeug - 127.0.0.1 - - [25/Jun/2025 21:19:29] "GET /pixel HTTP/1.1" 200 -
+2025-06-25 21:19:29,707 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-06-25 21:20:20,712 - INFO - werkzeug - 127.0.0.1 - - [25/Jun/2025 21:20:20] "[33mGET / HTTP/1.1[0m" 404 -
+2025-06-25 21:20:20,769 - INFO - werkzeug - 127.0.0.1 - - [25/Jun/2025 21:20:20] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-25 21:21:06,480 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-25 21:21:06,482 - DEBUG - __main__ - Tracking database initialized
+2025-06-25 21:21:06,486 - INFO - __main__ - Tracking server started on port 5000
+2025-06-25 21:21:06,494 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-06-25 21:21:06,518 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.20:5000
+2025-06-25 21:21:06,519 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-25 21:21:06,999 - INFO - __main__ - Pixel hit received for email ID: None
+2025-06-25 21:21:06,999 - INFO - werkzeug - 127.0.0.1 - - [25/Jun/2025 21:21:06] "GET /pixel HTTP/1.1" 200 -
+2025-06-25 21:21:06,999 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-06-25 21:30:40,099 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-25 21:30:40,101 - DEBUG - __main__ - Tracking database initialized
+2025-06-25 21:30:40,104 - INFO - __main__ - Tracking server started on port 5000
+2025-06-25 21:30:40,111 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-06-25 21:30:40,115 - INFO - __main__ - Pixel hit received for email ID: None
+2025-06-25 21:30:40,115 - INFO - werkzeug - 127.0.0.1 - - [25/Jun/2025 21:30:40] "GET /pixel HTTP/1.1" 200 -
+2025-06-25 21:30:40,116 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-06-25 21:30:40,139 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.20:5000
+2025-06-25 21:30:40,139 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-25 21:30:50,151 - DEBUG - __main__ - Mode toggled to multiple
+2025-06-25 21:56:39,283 - DEBUG - __main__ - Tracking data loaded
+2025-06-25 22:07:13,024 - DEBUG - __main__ - Tracking data loaded
+2025-06-26 20:11:40,071 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-06-26 20:11:40,071 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-26 20:14:49,330 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-06-26 20:14:49,330 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-26 20:15:37,098 - INFO - werkzeug - 127.0.0.1 - - [26/Jun/2025 20:15:37] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-30 22:08:54,313 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-06-30 22:08:54,314 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-30 22:18:09,661 - ERROR - __main__ - Initialization error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 85, in __init__
+    self.setup_gui()
+    ^^^^^^^^^^^^^^
+AttributeError: 'EmailSenderApp' object has no attribute 'setup_gui'
+2025-06-30 22:18:46,544 - ERROR - __main__ - Initialization error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 85, in __init__
+    self.setup_gui()
+    ^^^^^^^^^^^^^^
+AttributeError: 'EmailSenderApp' object has no attribute 'setup_gui'
+2025-06-30 22:32:57,979 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-06-30 22:32:57,979 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-30 22:33:34,437 - ERROR - __main__ - Initialization error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 85, in __init__
+    self.setup_gui()
+    ^^^^^^^^^^^^^^
+AttributeError: 'EmailSenderApp' object has no attribute 'setup_gui'
+2025-06-30 22:49:07,514 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-06-30 22:49:07,514 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-06-30 22:54:51,981 - ERROR - __main__ - Initialization error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 88, in __init__
+    self.load_config()
+    ^^^^^^^^^^^^^^
+AttributeError: 'EmailSenderApp' object has no attribute 'setup_gui'
+2025-06-30 22:55:47,566 - ERROR - __main__ - Initialization error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 87, in __init__
+    self.setup_gui()
+    ^^^^^^^^^^^^^^
+AttributeError: 'EmailSenderApp' object has no attribute 'setup_gui'
+2025-06-30 22:58:10,051 - ERROR - __main__ - Initialization error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 87, in __init__
+    self.setup_gui()
+    ^^^^^^^^^^^^^^
+AttributeError: 'EmailSenderApp' object has no attribute 'setup_gui'
+2025-06-30 23:01:20,566 - ERROR - __main__ - Initialization error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 87, in __init__
+    self.setup_gui()
+    ^^^^^^^^^^^^^^
+AttributeError: 'EmailSenderApp' object has no attribute 'setup_gui'
+2025-06-30 23:09:45,529 - ERROR - __main__ - Main execution error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 905, in <module>
+    app = EmailSenderApp(root)
+          ^^^^^^^^^^^^^^^^^^^^
+TypeError: EmailSenderApp() takes no arguments
+2025-06-30 23:10:46,443 - ERROR - __main__ - Main execution error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 903, in <module>
+    app = EmailSenderApp(root)
+          ^^^^^^^^^^^^^^^^^^^^
+TypeError: EmailSenderApp() takes no arguments
+2025-06-30 23:16:22,539 - ERROR - __main__ - Main execution error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 903, in <module>
+    app = EmailSenderApp(root)
+          ^^^^^^^^^^^^^^^^^^^^
+TypeError: EmailSenderApp() takes no arguments
+2025-06-30 23:18:07,139 - ERROR - __main__ - Application error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 279, in <module>
+    app = EmailSenderApp(root)
+          ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 61, in __init__
+    self.setup_gui()
+    ^^^^^^^^^^^^^^
+AttributeError: 'EmailSenderApp' object has no attribute 'setup_gui'
+2025-06-30 23:25:20,906 - ERROR - __main__ - Main execution error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 933, in <module>
+    app = EmailSenderApp(root)
+          ^^^^^^^^^^^^^^^^^^^^
+TypeError: EmailSenderApp() takes no arguments
+2025-06-30 23:27:31,505 - ERROR - __main__ - Main execution error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 933, in <module>
+    app = EmailSenderApp(root)
+          ^^^^^^^^^^^^^^^^^^^^
+TypeError: EmailSenderApp() takes no arguments
+2025-06-30 23:27:48,160 - ERROR - __main__ - Main execution error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 933, in <module>
+    app = EmailSenderApp(root)
+          ^^^^^^^^^^^^^^^^^^^^
+TypeError: EmailSenderApp() takes no arguments
+2025-06-30 23:29:53,972 - ERROR - __main__ - Unexpected GUI setup error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 266, in setup_gui
+    self.send_btn = ttk.Button(self.btn_frame, text="Send Emails 🚀", command=self.start_sending, style="Primary.TButton", width=20)
+                                                                             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmailSenderApp' object has no attribute 'start_sending'
+2025-06-30 23:37:13,035 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-30 23:37:13,064 - DEBUG - __main__ - Tracking database initialized
+2025-06-30 23:37:13,065 - ERROR - __main__ - Initialization error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 90, in __init__
+    self.start_tracking_server()
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 122, in start_tracking_server
+    flask_app = Flask(_name_)
+                      ^^^^^^
+NameError: name '_name_' is not defined
+2025-06-30 23:37:55,961 - DEBUG - __main__ - No file selected in add_attachment
+2025-06-30 23:38:02,560 - DEBUG - __main__ - Mode toggled to multiple
+2025-06-30 23:38:15,923 - DEBUG - __main__ - No file selected in search_csv
+2025-06-30 23:46:10,355 - ERROR - __main__ - Unexpected GUI setup error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 266, in setup_gui
+    self.send_btn = ttk.Button(self.btn_frame, text="Send Emails 🚀", command=self.start_sending, style="Primary.TButton", width=20)
+                                                                             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmailSenderApp' object has no attribute 'start_sending'
+2025-06-30 23:46:15,504 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-30 23:46:15,508 - DEBUG - __main__ - Tracking database initialized
+2025-06-30 23:46:15,509 - ERROR - __main__ - Initialization error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 90, in __init__
+    self.start_tracking_server()
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 122, in start_tracking_server
+    flask_app = Flask(_name_)
+                      ^^^^^^
+NameError: name '_name_' is not defined
+2025-06-30 23:55:29,873 - ERROR - __main__ - Unexpected GUI setup error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 266, in setup_gui
+    self.send_btn = ttk.Button(self.btn_frame, text="Send Emails 🚀", command=self.start_sending, style="Primary.TButton", width=20)
+                                                                             ^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmailSenderApp' object has no attribute 'start_sending'
+2025-06-30 23:55:32,477 - DEBUG - __main__ - Configuration loaded successfully
+2025-06-30 23:55:32,482 - DEBUG - __main__ - Tracking database initialized
+2025-06-30 23:55:32,483 - ERROR - __main__ - Initialization error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 90, in __init__
+    self.start_tracking_server()
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 122, in start_tracking_server
+    flask_app = Flask(_name_)
+                      ^^^^^^
+NameError: name '_name_' is not defined
+2025-07-01 00:30:54,589 - ERROR - __main__ - Initialization error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\py.py", line 88, in __init__
+    self.setup_gui()
+    ^^^^^^^^^^^^^^
+AttributeError: 'EmailSenderApp' object has no attribute 'setup_gui'
+2025-07-01 08:04:49,152 - ERROR - __main__ - Main execution error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 904, in <module>
+    app = EmailSenderApp(root)
+          ^^^^^^^^^^^^^^^^^^^^
+TypeError: EmailSenderApp() takes no arguments
+2025-07-01 08:28:10,842 - ERROR - __main__ - Main execution error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 903, in <module>
+    app = EmailSenderApp(root)
+          ^^^^^^^^^^^^^^^^^^^^
+TypeError: EmailSenderApp() takes no arguments
+2025-07-01 08:35:36,910 - ERROR - __main__ - Main execution error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 904, in <module>
+    app = EmailSenderApp(root)
+          ^^^^^^^^^^^^^^^^^^^^
+TypeError: EmailSenderApp() takes no arguments
+2025-07-01 08:38:15,334 - ERROR - __main__ - Main execution error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 902, in <module>
+    app = EmailSenderApp(root)
+          ^^^^^^^^^^^^^^^^^^^^
+TypeError: EmailSenderApp() takes no arguments
+2025-07-01 08:46:24,647 - DEBUG - __main__ - Configuration loaded successfully
+2025-07-01 08:46:24,680 - DEBUG - __main__ - Tracking database initialized
+2025-07-01 08:46:24,680 - ERROR - __main__ - Initialization error
+Traceback (most recent call last):
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 88, in __init__
+    self.start_tracking_server()
+  File "C:\Users\puspr\OneDrive\Desktop\novanectar\email_sender_corrected.py", line 120, in start_tracking_server
+    flask_app = Flask(_name_)
+                      ^^^^^^
+NameError: name '_name_' is not defined
+2025-07-01 08:51:09,692 - DEBUG - __main__ - Configuration loaded successfully
+2025-07-01 08:51:09,697 - DEBUG - __main__ - Tracking database initialized
+2025-07-01 08:51:09,706 - INFO - __main__ - Tracking server started on port 5000
+2025-07-01 08:51:09,735 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 08:51:09,754 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.20:5000
+2025-07-01 08:51:09,761 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-01 08:51:10,251 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 08:51:10,251 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 08:51:10] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 08:51:10,251 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 08:51:47,725 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 08:51:47,731 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 08:51:47,732 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 08:51:47] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 08:51:47,733 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 08:51:47,734 - DEBUG - __main__ - Generated tracking pixel for email_id: 763a7aa5-67f1-4cac-b361-e68af9f9e02e
+2025-07-01 08:51:47,735 - INFO - __main__ - Sending email to puspsiddhtripathi2@gmail.com with tracking ID 763a7aa5-67f1-4cac-b361-e68af9f9e02e, subject: hello
+2025-07-01 08:51:47,748 - DEBUG - __main__ - Inserted tracking record for email_id: 763a7aa5-67f1-4cac-b361-e68af9f9e02e
+2025-07-01 08:51:52,829 - INFO - __main__ - Successfully sent email to puspsiddhtripathi2@gmail.com
+2025-07-01 08:53:05,767 - INFO - __main__ - Pixel hit received for email ID: 63a7aa5-67f1-4cac-b361-e68af9f9e02e
+2025-07-01 08:53:05,771 - INFO - __main__ - Email with ID 63a7aa5-67f1-4cac-b361-e68af9f9e02e marked as opened at 2025-07-01T08:53:05.771206
+2025-07-01 08:53:05,773 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 08:53:05] "GET /pixel?id=63a7aa5-67f1-4cac-b361-e68af9f9e02e HTTP/1.1" 200 -
+2025-07-01 08:53:05,837 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 08:53:05] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-07-01 08:53:38,883 - DEBUG - __main__ - Tracking data loaded
+2025-07-01 09:32:06,496 - DEBUG - __main__ - Configuration loaded successfully
+2025-07-01 09:32:06,904 - DEBUG - __main__ - Tracking database initialized
+2025-07-01 09:32:06,911 - INFO - __main__ - Tracking server started on port 5000
+2025-07-01 09:32:06,930 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 09:32:06,950 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.20:5000
+2025-07-01 09:32:06,950 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-01 09:32:07,453 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 09:32:07,455 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 09:32:07] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 09:32:07,456 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 09:44:57,126 - DEBUG - __main__ - No file selected in add_attachment
+2025-07-01 09:47:16,128 - DEBUG - __main__ - Mode toggled to multiple
+2025-07-01 09:48:06,594 - DEBUG - __main__ - Status updated: Total=2, Sent=0, Failed=0, Left=2
+2025-07-01 09:48:06,594 - DEBUG - __main__ - Loaded 2 valid emails from C:/Users/puspr/OneDrive/Desktop/novanectar/emails.csv
+2025-07-01 09:49:12,281 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 09:49:12,286 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 09:49:12,293 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 09:49:12,297 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 09:49:12] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 09:49:12,299 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 09:49:12,302 - DEBUG - __main__ - Generated tracking pixel for email_id: 99b7c25a-b30e-4352-9943-e87dcf84ec3b
+2025-07-01 09:49:12,304 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 09:49:12,304 - INFO - __main__ - Sending email to pusprajtripathi2@gmail.com with tracking ID 99b7c25a-b30e-4352-9943-e87dcf84ec3b, subject: hello
+2025-07-01 09:49:12,307 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 09:49:12] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 09:49:12,309 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 09:49:12,310 - DEBUG - __main__ - Generated tracking pixel for email_id: eed07a81-dbe5-4664-a9ff-4125aeb74ca2
+2025-07-01 09:49:12,313 - INFO - __main__ - Sending email to puspsiddhtripathi9005@gmail.com with tracking ID eed07a81-dbe5-4664-a9ff-4125aeb74ca2, subject: hello
+2025-07-01 09:49:12,321 - DEBUG - __main__ - Inserted tracking record for email_id: 99b7c25a-b30e-4352-9943-e87dcf84ec3b
+2025-07-01 09:49:12,332 - DEBUG - __main__ - Inserted tracking record for email_id: eed07a81-dbe5-4664-a9ff-4125aeb74ca2
+2025-07-01 09:49:16,102 - INFO - __main__ - Successfully sent email to pusprajtripathi2@gmail.com
+2025-07-01 09:49:16,104 - DEBUG - __main__ - Status updated: Total=2, Sent=1, Failed=0, Left=1
+2025-07-01 09:49:16,851 - INFO - __main__ - Successfully sent email to puspsiddhtripathi9005@gmail.com
+2025-07-01 09:49:42,272 - INFO - __main__ - Waited 26.17 seconds before next email
+2025-07-01 09:49:42,274 - DEBUG - __main__ - Status updated: Total=2, Sent=2, Failed=0, Left=0
+2025-07-01 09:56:39,541 - DEBUG - __main__ - Tracking data loaded
+2025-07-01 09:57:20,436 - DEBUG - __main__ - Tracking data loaded
+2025-07-01 12:48:41,731 - DEBUG - __main__ - Configuration loaded successfully
+2025-07-01 12:48:41,743 - DEBUG - __main__ - Tracking database initialized
+2025-07-01 12:48:41,747 - INFO - __main__ - Tracking server started on port 5000
+2025-07-01 12:48:41,754 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 12:48:41,777 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.120.49:5000
+2025-07-01 12:48:41,777 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-01 12:48:42,259 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 12:48:42,261 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 12:48:42] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 12:48:42,261 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 16:16:04,872 - DEBUG - __main__ - Configuration loaded successfully
+2025-07-01 16:16:04,877 - DEBUG - __main__ - Tracking database initialized
+2025-07-01 16:16:04,882 - INFO - __main__ - Tracking server started on port 5000
+2025-07-01 16:16:04,895 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 16:16:04,910 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://127.0.0.1:5000
+2025-07-01 16:16:04,910 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-01 16:16:04,920 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 16:16:04,920 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 16:16:04] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 16:16:04,921 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 16:16:13,340 - DEBUG - __main__ - Mode toggled to multiple
+2025-07-01 16:16:35,752 - DEBUG - __main__ - Status updated: Total=2, Sent=0, Failed=0, Left=2
+2025-07-01 16:16:35,752 - DEBUG - __main__ - Loaded 2 valid emails from C:/Users/puspr/OneDrive/Desktop/novanectar/emails.csv
+2025-07-01 16:17:00,851 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 16:17:00,851 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 16:17:00,854 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 16:17:00,854 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 16:17:00] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 16:17:00,854 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 16:17:00,854 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 16:17:00] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 16:17:00,854 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 16:17:00,854 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 16:17:00,854 - DEBUG - __main__ - Generated tracking pixel for email_id: be037ef8-17ee-4679-9bc6-2d4d52402264
+2025-07-01 16:17:00,854 - INFO - __main__ - Sending email to pusprajtripathi2@gmail.com with tracking ID be037ef8-17ee-4679-9bc6-2d4d52402264, subject: hello sagra
+2025-07-01 16:17:00,854 - DEBUG - __main__ - Generated tracking pixel for email_id: 0420195a-5cd6-441f-8205-86236f2f19bb
+2025-07-01 16:17:00,854 - INFO - __main__ - Sending email to puspsiddhtripathi9005@gmail.com with tracking ID 0420195a-5cd6-441f-8205-86236f2f19bb, subject: hello sagra
+2025-07-01 16:17:00,860 - DEBUG - __main__ - Inserted tracking record for email_id: 0420195a-5cd6-441f-8205-86236f2f19bb
+2025-07-01 16:17:00,860 - ERROR - __main__ - Network error for puspsiddhtripathi9005@gmail.com: [Errno 11001] getaddrinfo failed
+2025-07-01 16:17:00,872 - DEBUG - __main__ - Inserted tracking record for email_id: be037ef8-17ee-4679-9bc6-2d4d52402264
+2025-07-01 16:17:00,874 - ERROR - __main__ - Network error for pusprajtripathi2@gmail.com: [Errno 11001] getaddrinfo failed
+2025-07-01 16:17:05,528 - DEBUG - __main__ - Status updated: Total=2, Sent=0, Failed=1, Left=1
+2025-07-01 16:17:30,852 - INFO - __main__ - Waited 25.32 seconds before next email
+2025-07-01 16:17:30,852 - DEBUG - __main__ - Status updated: Total=2, Sent=0, Failed=2, Left=0
+2025-07-01 16:18:18,892 - DEBUG - __main__ - No file selected in add_attachment
+2025-07-01 16:18:21,609 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 16:18:21,609 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 16:18:21,609 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 16:18:21,617 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 16:18:21] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 16:18:21,617 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 16:18:21,617 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 16:18:21] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 16:18:21,617 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 16:18:21,617 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 16:18:21,617 - DEBUG - __main__ - Generated tracking pixel for email_id: 359b34ca-2ad0-4cef-943a-545feac5af8f
+2025-07-01 16:18:21,617 - INFO - __main__ - Sending email to puspsiddhtripathi9005@gmail.com with tracking ID 359b34ca-2ad0-4cef-943a-545feac5af8f, subject: hello sagra
+2025-07-01 16:18:21,617 - DEBUG - __main__ - Generated tracking pixel for email_id: da19f8bd-5272-4e9e-8c9a-2c27e378de16
+2025-07-01 16:18:21,620 - INFO - __main__ - Sending email to pusprajtripathi2@gmail.com with tracking ID da19f8bd-5272-4e9e-8c9a-2c27e378de16, subject: hello sagra
+2025-07-01 16:18:21,625 - DEBUG - __main__ - Inserted tracking record for email_id: 359b34ca-2ad0-4cef-943a-545feac5af8f
+2025-07-01 16:18:21,631 - ERROR - __main__ - Network error for puspsiddhtripathi9005@gmail.com: [Errno 11001] getaddrinfo failed
+2025-07-01 16:18:21,650 - DEBUG - __main__ - Inserted tracking record for email_id: da19f8bd-5272-4e9e-8c9a-2c27e378de16
+2025-07-01 16:18:21,666 - ERROR - __main__ - Network error for pusprajtripathi2@gmail.com: [Errno 11001] getaddrinfo failed
+2025-07-01 16:18:24,562 - DEBUG - __main__ - Status updated: Total=2, Sent=0, Failed=1, Left=1
+2025-07-01 16:18:32,926 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 16:18:32,927 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 16:18:32,929 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 16:18:32,929 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 16:18:32] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 16:18:32,929 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 16:18:32,930 - DEBUG - __main__ - Generated tracking pixel for email_id: 200a7d85-b532-46c6-8b37-c20bf86b92e8
+2025-07-01 16:18:32,930 - INFO - __main__ - Sending email to puspsiddhtripathi9005@gmail.com with tracking ID 200a7d85-b532-46c6-8b37-c20bf86b92e8, subject: hello sagra
+2025-07-01 16:18:32,940 - DEBUG - __main__ - Inserted tracking record for email_id: 200a7d85-b532-46c6-8b37-c20bf86b92e8
+2025-07-01 16:18:32,942 - ERROR - __main__ - Network error for puspsiddhtripathi9005@gmail.com: [Errno 11001] getaddrinfo failed
+2025-07-01 16:18:32,953 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 16:18:32,954 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 16:18:32] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 16:18:32,954 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 16:18:32,955 - DEBUG - __main__ - Generated tracking pixel for email_id: d28f0be9-fe03-4241-9eb2-92d99456a33e
+2025-07-01 16:18:32,956 - INFO - __main__ - Sending email to pusprajtripathi2@gmail.com with tracking ID d28f0be9-fe03-4241-9eb2-92d99456a33e, subject: hello sagra
+2025-07-01 16:18:32,964 - DEBUG - __main__ - Inserted tracking record for email_id: d28f0be9-fe03-4241-9eb2-92d99456a33e
+2025-07-01 16:18:32,965 - ERROR - __main__ - Network error for pusprajtripathi2@gmail.com: [Errno 11001] getaddrinfo failed
+2025-07-01 16:18:36,725 - DEBUG - __main__ - Status updated: Total=2, Sent=0, Failed=1, Left=1
+2025-07-01 16:18:48,801 - DEBUG - __main__ - Status updated: Total=0, Sent=0, Failed=0, Left=0
+2025-07-01 16:18:48,801 - DEBUG - __main__ - Fields cleared
+2025-07-01 16:18:51,609 - INFO - __main__ - Waited 27.04 seconds before next email
+2025-07-01 16:18:51,610 - DEBUG - __main__ - Status updated: Total=2, Sent=0, Failed=2, Left=0
+2025-07-01 16:19:02,927 - INFO - __main__ - Waited 26.20 seconds before next email
+2025-07-01 16:23:06,524 - DEBUG - __main__ - Tracking data loaded
+2025-07-01 16:23:15,665 - DEBUG - __main__ - Tracking data refreshed
+2025-07-01 16:34:15,274 - DEBUG - __main__ - Configuration loaded successfully
+2025-07-01 16:34:15,276 - DEBUG - __main__ - Tracking database initialized
+2025-07-01 16:34:15,281 - INFO - __main__ - Tracking server started on port 5000
+2025-07-01 16:34:15,289 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 16:34:15,309 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.120.49:5000
+2025-07-01 16:34:15,309 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-01 16:34:15,810 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 16:34:15,812 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 16:34:15] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 16:34:15,813 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 16:34:45,822 - DEBUG - __main__ - Configuration loaded successfully
+2025-07-01 16:34:45,822 - DEBUG - __main__ - Tracking database initialized
+2025-07-01 16:34:45,822 - INFO - __main__ - Tracking server started on port 5000
+2025-07-01 16:34:45,841 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 16:34:45,855 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.120.49:5000
+2025-07-01 16:34:45,855 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-01 16:34:46,361 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 16:34:46,364 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 16:34:46] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 16:34:46,364 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 16:35:12,273 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 16:35:12,289 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 16:35:12,289 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 16:35:12] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 16:35:12,291 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 16:35:12,292 - DEBUG - __main__ - Generated tracking pixel for email_id: abfe0e6a-357b-40fa-81a5-db35428d12a9
+2025-07-01 16:35:12,292 - INFO - __main__ - Sending email to puspsiddhtripathi2@gmail.com with tracking ID abfe0e6a-357b-40fa-81a5-db35428d12a9, subject: pusp
+2025-07-01 16:35:12,306 - DEBUG - __main__ - Inserted tracking record for email_id: abfe0e6a-357b-40fa-81a5-db35428d12a9
+2025-07-01 16:35:17,689 - INFO - __main__ - Successfully sent email to puspsiddhtripathi2@gmail.com
+2025-07-01 16:38:03,160 - INFO - __main__ - Pixel hit received for email ID: abfe0e6a-357b-40fa-81a5-db35428d12a9
+2025-07-01 16:38:03,169 - INFO - __main__ - Email with ID abfe0e6a-357b-40fa-81a5-db35428d12a9 marked as opened at 2025-07-01T16:38:03.161691
+2025-07-01 16:38:03,170 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 16:38:03] "GET /pixel?id=abfe0e6a-357b-40fa-81a5-db35428d12a9 HTTP/1.1" 200 -
+2025-07-01 16:38:03,198 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 16:38:03] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-07-01 16:38:58,365 - DEBUG - __main__ - Tracking data loaded
+2025-07-01 16:39:06,716 - DEBUG - __main__ - Tracking data refreshed
+2025-07-01 16:39:08,458 - DEBUG - __main__ - Tracking data refreshed
+2025-07-01 16:39:08,669 - DEBUG - __main__ - Tracking data refreshed
+2025-07-01 16:39:08,889 - DEBUG - __main__ - Tracking data refreshed
+2025-07-01 16:39:09,316 - DEBUG - __main__ - Tracking data refreshed
+2025-07-01 16:39:09,507 - DEBUG - __main__ - Tracking data refreshed
+2025-07-01 16:39:09,727 - DEBUG - __main__ - Tracking data refreshed
+2025-07-01 16:39:10,131 - DEBUG - __main__ - Tracking data refreshed
+2025-07-01 16:39:10,299 - DEBUG - __main__ - Tracking data refreshed
+2025-07-01 16:39:10,523 - DEBUG - __main__ - Tracking data refreshed
+2025-07-01 16:39:10,954 - DEBUG - __main__ - Tracking data refreshed
+2025-07-01 16:39:11,132 - DEBUG - __main__ - Tracking data refreshed
+2025-07-01 16:39:11,352 - DEBUG - __main__ - Tracking data refreshed
+2025-07-01 16:39:11,723 - DEBUG - __main__ - Tracking data refreshed
+2025-07-01 16:39:11,913 - DEBUG - __main__ - Tracking data refreshed
+2025-07-01 16:39:12,140 - DEBUG - __main__ - Tracking data refreshed
+2025-07-01 16:39:35,589 - DEBUG - __main__ - Tracking data refreshed
+2025-07-01 17:08:40,090 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 17:08:40,100 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 17:08:40,102 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 17:08:40] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 17:08:40,103 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 17:08:40,104 - DEBUG - __main__ - Generated tracking pixel for email_id: 73b8dfb0-0a8e-4df3-9bd7-22b3848a6a42
+2025-07-01 17:08:40,104 - INFO - __main__ - Sending email to puspsiddhtripathi2@gmail.com with tracking ID 73b8dfb0-0a8e-4df3-9bd7-22b3848a6a42, subject: pusp
+2025-07-01 17:08:40,111 - DEBUG - __main__ - Inserted tracking record for email_id: 73b8dfb0-0a8e-4df3-9bd7-22b3848a6a42
+2025-07-01 17:08:45,133 - INFO - __main__ - Successfully sent email to puspsiddhtripathi2@gmail.com
+2025-07-01 17:12:33,358 - DEBUG - __main__ - Configuration loaded successfully
+2025-07-01 17:12:33,361 - DEBUG - __main__ - Tracking database initialized
+2025-07-01 17:12:33,367 - INFO - __main__ - Tracking server started on port 5000
+2025-07-01 17:12:33,378 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 17:12:33,393 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.120.49:5000
+2025-07-01 17:12:33,393 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-01 17:12:33,888 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 17:12:33,891 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 17:12:33] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 17:12:33,892 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 17:12:44,518 - DEBUG - __main__ - Mode toggled to multiple
+2025-07-01 17:13:09,360 - DEBUG - __main__ - Status updated: Total=2, Sent=0, Failed=0, Left=2
+2025-07-01 17:13:09,361 - DEBUG - __main__ - Loaded 2 valid emails from C:/Users/puspr/OneDrive/Desktop/novanectar/emails.csv
+2025-07-01 17:13:35,645 - DEBUG - __main__ - No file selected in add_attachment
+2025-07-01 17:13:37,784 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 17:13:37,785 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 17:13:37,788 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 17:13:37,791 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 17:13:37] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 17:13:37,791 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 17:13:37,793 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 17:13:37,793 - DEBUG - __main__ - Generated tracking pixel for email_id: 3a8762b1-18f8-4001-aa81-a3150917b012
+2025-07-01 17:13:37,793 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 17:13:37] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 17:13:37,794 - INFO - __main__ - Sending email to pusprajtripathi2@gmail.com with tracking ID 3a8762b1-18f8-4001-aa81-a3150917b012, subject: hello
+2025-07-01 17:13:37,795 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 17:13:37,796 - DEBUG - __main__ - Generated tracking pixel for email_id: 69171cb5-e742-417f-bf6e-8b95e1c8ba22
+2025-07-01 17:13:37,797 - INFO - __main__ - Sending email to puspsiddhtripathi9005@gmail.com with tracking ID 69171cb5-e742-417f-bf6e-8b95e1c8ba22, subject: hello
+2025-07-01 17:13:37,815 - DEBUG - __main__ - Inserted tracking record for email_id: 3a8762b1-18f8-4001-aa81-a3150917b012
+2025-07-01 17:13:37,829 - DEBUG - __main__ - Inserted tracking record for email_id: 69171cb5-e742-417f-bf6e-8b95e1c8ba22
+2025-07-01 17:13:42,233 - INFO - __main__ - Successfully sent email to puspsiddhtripathi9005@gmail.com
+2025-07-01 17:13:42,452 - INFO - __main__ - Successfully sent email to pusprajtripathi2@gmail.com
+2025-07-01 17:13:42,453 - DEBUG - __main__ - Status updated: Total=2, Sent=1, Failed=0, Left=1
+2025-07-01 17:13:53,814 - DEBUG - __main__ - Tracking data loaded
+2025-07-01 17:14:07,777 - INFO - __main__ - Waited 25.32 seconds before next email
+2025-07-01 17:14:07,778 - DEBUG - __main__ - Status updated: Total=2, Sent=2, Failed=0, Left=0
+2025-07-01 17:16:16,035 - INFO - __main__ - Pixel hit received for email ID: 69171cb5-e742-417f-bf6e-8b95e1c8ba22
+2025-07-01 17:16:16,044 - INFO - __main__ - Email with ID 69171cb5-e742-417f-bf6e-8b95e1c8ba22 marked as opened at 2025-07-01T17:16:16.037903
+2025-07-01 17:16:16,046 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 17:16:16] "GET /pixel?id=69171cb5-e742-417f-bf6e-8b95e1c8ba22 HTTP/1.1" 200 -
+2025-07-01 17:16:29,884 - DEBUG - __main__ - Tracking data loaded
+2025-07-01 17:35:34,739 - DEBUG - __main__ - Configuration loaded successfully
+2025-07-01 17:35:34,741 - DEBUG - __main__ - Tracking database initialized
+2025-07-01 17:35:34,755 - INFO - __main__ - Tracking server started on port 5000
+2025-07-01 17:35:34,777 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 17:35:34,806 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.120.49:5000
+2025-07-01 17:35:34,807 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-01 17:35:35,294 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 17:35:35,297 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 17:35:35] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 17:35:35,298 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 17:35:51,403 - DEBUG - __main__ - Tracking data loaded
+2025-07-01 17:44:28,741 - DEBUG - __main__ - Mode toggled to multiple
+2025-07-01 17:44:49,896 - DEBUG - __main__ - No file selected in search_csv
+2025-07-01 17:44:52,633 - DEBUG - __main__ - Status updated: Total=0, Sent=0, Failed=0, Left=0
+2025-07-01 17:44:52,633 - DEBUG - __main__ - Mode toggled to single
+2025-07-01 17:45:27,123 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 17:45:27,132 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 17:45:27,133 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 17:45:27] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 17:45:27,134 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 17:45:27,136 - DEBUG - __main__ - Generated tracking pixel for email_id: 0c472c22-ee00-424e-8fd4-b0e9fe02516d
+2025-07-01 17:45:27,136 - INFO - __main__ - Sending email to dheerajm047@gmail.com with tracking ID 0c472c22-ee00-424e-8fd4-b0e9fe02516d, subject: Hello
+2025-07-01 17:45:27,159 - DEBUG - __main__ - Inserted tracking record for email_id: 0c472c22-ee00-424e-8fd4-b0e9fe02516d
+2025-07-01 17:45:31,166 - INFO - __main__ - Successfully sent email to dheerajm047@gmail.com
+2025-07-01 17:46:02,007 - INFO - __main__ - Pixel hit received for email ID: 0c472c22-ee00-424e-8fd4-b0e9fe02516d
+2025-07-01 17:46:02,020 - INFO - __main__ - Email with ID 0c472c22-ee00-424e-8fd4-b0e9fe02516d marked as opened at 2025-07-01T17:46:02.010572
+2025-07-01 17:46:02,022 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 17:46:02] "GET /pixel?id=0c472c22-ee00-424e-8fd4-b0e9fe02516d HTTP/1.1" 200 -
+2025-07-01 17:46:10,150 - DEBUG - __main__ - Tracking data loaded
+2025-07-01 19:20:01,374 - DEBUG - __main__ - Configuration loaded successfully
+2025-07-01 19:20:01,385 - DEBUG - __main__ - Tracking database initialized
+2025-07-01 19:20:01,394 - INFO - __main__ - Tracking server started on port 5000
+2025-07-01 19:20:01,410 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 19:20:01,433 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.120.49:5000
+2025-07-01 19:20:01,433 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-01 19:20:01,939 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 19:20:01,941 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 19:20:01] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 19:20:01,941 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 19:21:23,063 - DEBUG - __main__ - Configuration loaded successfully
+2025-07-01 19:21:23,066 - DEBUG - __main__ - Tracking database initialized
+2025-07-01 19:21:23,075 - INFO - __main__ - Tracking server started on port 5000
+2025-07-01 19:21:23,088 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 19:21:23,109 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.120.49:5000
+2025-07-01 19:21:23,111 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-01 19:21:23,600 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 19:21:23,602 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 19:21:23] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 19:21:23,604 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 19:22:12,829 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-01 19:22:12,836 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-01 19:22:12,837 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 19:22:12] "GET /pixel HTTP/1.1" 200 -
+2025-07-01 19:22:12,838 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-01 19:22:12,840 - DEBUG - __main__ - Generated tracking pixel for email_id: cc3a2336-6ea9-42fb-aa22-cd93f83a41a0
+2025-07-01 19:22:12,842 - INFO - __main__ - Sending email to dheerajm047@gmail.com with tracking ID cc3a2336-6ea9-42fb-aa22-cd93f83a41a0, subject: hello
+2025-07-01 19:22:12,856 - DEBUG - __main__ - Inserted tracking record for email_id: cc3a2336-6ea9-42fb-aa22-cd93f83a41a0
+2025-07-01 19:22:16,986 - INFO - __main__ - Successfully sent email to dheerajm047@gmail.com
+2025-07-01 19:22:24,425 - DEBUG - __main__ - Tracking data loaded
+2025-07-01 19:22:52,132 - INFO - __main__ - Pixel hit received for email ID: cc3a2336-6ea9-42fb-aa22-cd93f83a41a0
+2025-07-01 19:22:52,146 - INFO - __main__ - Email with ID cc3a2336-6ea9-42fb-aa22-cd93f83a41a0 marked as opened at 2025-07-01T19:22:52.133369
+2025-07-01 19:22:52,149 - INFO - werkzeug - 127.0.0.1 - - [01/Jul/2025 19:22:52] "GET /pixel?id=cc3a2336-6ea9-42fb-aa22-cd93f83a41a0 HTTP/1.1" 200 -
+2025-07-01 19:23:02,812 - DEBUG - __main__ - Tracking data loaded
+2025-07-02 10:28:49,808 - DEBUG - __main__ - Configuration loaded successfully
+2025-07-02 10:28:49,824 - DEBUG - __main__ - Tracking database initialized
+2025-07-02 10:28:49,829 - INFO - __main__ - Tracking server started on port 5000
+2025-07-02 10:28:49,837 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-02 10:28:49,853 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.23:5000
+2025-07-02 10:28:49,853 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-02 10:28:50,351 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-02 10:28:50,352 - INFO - werkzeug - 127.0.0.1 - - [02/Jul/2025 10:28:50] "GET /pixel HTTP/1.1" 200 -
+2025-07-02 10:28:50,353 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-02 10:30:41,303 - DEBUG - __main__ - Mode toggled to multiple
+2025-07-02 10:37:44,729 - DEBUG - __main__ - Configuration loaded successfully
+2025-07-02 10:37:44,731 - DEBUG - __main__ - Tracking database initialized
+2025-07-02 10:37:44,735 - INFO - __main__ - Tracking server started on port 5000
+2025-07-02 10:37:44,742 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-02 10:37:44,756 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.23:5000
+2025-07-02 10:37:44,756 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-02 10:37:45,247 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-02 10:37:45,249 - INFO - werkzeug - 127.0.0.1 - - [02/Jul/2025 10:37:45] "GET /pixel HTTP/1.1" 200 -
+2025-07-02 10:37:45,250 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-02 14:06:11,233 - DEBUG - __main__ - Configuration loaded successfully
+2025-07-02 14:06:11,252 - DEBUG - __main__ - Tracking database initialized
+2025-07-02 14:06:11,259 - INFO - __main__ - Tracking server started on port 5000
+2025-07-02 14:06:11,270 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-02 14:06:11,299 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.23:5000
+2025-07-02 14:06:11,300 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-02 14:06:11,789 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-02 14:06:11,792 - INFO - werkzeug - 127.0.0.1 - - [02/Jul/2025 14:06:11] "GET /pixel HTTP/1.1" 200 -
+2025-07-02 14:06:11,794 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-02 14:07:00,092 - INFO - __main__ - Pixel hit received for email ID: cc3a2336-6ea9-42fb-aa22-cd93f83a41a
+2025-07-02 14:07:00,096 - INFO - __main__ - Email with ID cc3a2336-6ea9-42fb-aa22-cd93f83a41a marked as opened at 2025-07-02T14:07:00.094810
+2025-07-02 14:07:00,098 - INFO - werkzeug - 127.0.0.1 - - [02/Jul/2025 14:07:00] "GET /pixel?id=cc3a2336-6ea9-42fb-aa22-cd93f83a41a HTTP/1.1" 200 -
+2025-07-02 14:07:00,139 - INFO - werkzeug - 127.0.0.1 - - [02/Jul/2025 14:07:00] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-07-02 14:07:29,518 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-02 14:07:29,522 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-02 14:07:29,523 - INFO - werkzeug - 127.0.0.1 - - [02/Jul/2025 14:07:29] "GET /pixel HTTP/1.1" 200 -
+2025-07-02 14:07:29,524 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-02 14:07:29,526 - DEBUG - __main__ - Generated tracking pixel for email_id: 5f0ee177-41af-465f-b4d6-2d411328c9b9
+2025-07-02 14:07:29,526 - INFO - __main__ - Sending email to pusprajtripathi2@gmail.com with tracking ID 5f0ee177-41af-465f-b4d6-2d411328c9b9, subject: hello
+2025-07-02 14:07:29,543 - DEBUG - __main__ - Inserted tracking record for email_id: 5f0ee177-41af-465f-b4d6-2d411328c9b9
+2025-07-02 14:07:33,796 - INFO - __main__ - Successfully sent email to pusprajtripathi2@gmail.com
+2025-07-02 14:08:51,576 - DEBUG - __main__ - Configuration loaded successfully
+2025-07-02 14:08:51,580 - DEBUG - __main__ - Tracking database initialized
+2025-07-02 14:08:51,587 - INFO - __main__ - Tracking server started on port 5000
+2025-07-02 14:08:51,599 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-02 14:08:51,625 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.23:5000
+2025-07-02 14:08:51,626 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-02 14:08:52,110 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-02 14:08:52,112 - INFO - werkzeug - 127.0.0.1 - - [02/Jul/2025 14:08:52] "GET /pixel HTTP/1.1" 200 -
+2025-07-02 14:08:52,114 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-02 14:09:23,522 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-02 14:09:23,526 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-02 14:09:23,528 - INFO - werkzeug - 127.0.0.1 - - [02/Jul/2025 14:09:23] "GET /pixel HTTP/1.1" 200 -
+2025-07-02 14:09:23,529 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-02 14:09:23,531 - DEBUG - __main__ - Generated tracking pixel for email_id: 193fd9e1-5251-4ca2-ae51-3926615be516
+2025-07-02 14:09:23,531 - INFO - __main__ - Sending email to pusprajtripathi2@gmail.com with tracking ID 193fd9e1-5251-4ca2-ae51-3926615be516, subject: hello
+2025-07-02 14:09:23,552 - DEBUG - __main__ - Inserted tracking record for email_id: 193fd9e1-5251-4ca2-ae51-3926615be516
+2025-07-02 14:09:27,208 - INFO - __main__ - Successfully sent email to pusprajtripathi2@gmail.com
+2025-07-02 14:10:11,199 - INFO - __main__ - Pixel hit received for email ID: 193fd9e1-5251-4ca2-ae51-3926615be516
+2025-07-02 14:10:11,214 - INFO - __main__ - Email with ID 193fd9e1-5251-4ca2-ae51-3926615be516 marked as opened at 2025-07-02T14:10:11.203885
+2025-07-02 14:10:11,216 - INFO - werkzeug - 127.0.0.1 - - [02/Jul/2025 14:10:11] "GET /pixel?id=193fd9e1-5251-4ca2-ae51-3926615be516 HTTP/1.1" 200 -
+2025-07-02 14:10:15,480 - DEBUG - __main__ - Tracking data loaded
+2025-07-21 11:27:35,505 - DEBUG - __main__ - Configuration loaded successfully
+2025-07-21 11:27:35,519 - DEBUG - __main__ - Tracking database initialized
+2025-07-21 11:27:35,526 - INFO - __main__ - Tracking server started on port 5000
+2025-07-21 11:27:35,535 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-21 11:27:35,554 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.13:5000
+2025-07-21 11:27:35,555 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-21 11:27:36,055 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-21 11:27:36,057 - INFO - werkzeug - 127.0.0.1 - - [21/Jul/2025 11:27:36] "GET /pixel HTTP/1.1" 200 -
+2025-07-21 11:27:36,058 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-21 11:27:41,189 - DEBUG - __main__ - Mode toggled to multiple
+2025-07-21 11:28:00,890 - DEBUG - __main__ - Status updated: Total=2, Sent=0, Failed=0, Left=2
+2025-07-21 11:28:00,891 - DEBUG - __main__ - Loaded 2 valid emails from C:/Users/puspr/OneDrive/Documents/novanectar/emails.csv
+2025-07-21 11:29:06,354 - DEBUG - __main__ - Status updated: Total=3, Sent=0, Failed=0, Left=3
+2025-07-21 11:29:06,355 - DEBUG - __main__ - Loaded 3 valid emails from C:/Users/puspr/OneDrive/Documents/novanectar/emails.csv
+2025-07-21 11:29:21,235 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-21 11:29:21,238 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-21 11:29:21,240 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-21 11:29:21,243 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-21 11:29:21,244 - INFO - werkzeug - 127.0.0.1 - - [21/Jul/2025 11:29:21] "GET /pixel HTTP/1.1" 200 -
+2025-07-21 11:29:21,245 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-21 11:29:21,246 - INFO - werkzeug - 127.0.0.1 - - [21/Jul/2025 11:29:21] "GET /pixel HTTP/1.1" 200 -
+2025-07-21 11:29:21,248 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-21 11:29:21,250 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-21 11:29:21,251 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-21 11:29:21,251 - DEBUG - __main__ - Generated tracking pixel for email_id: cdc3c2c2-95ab-4246-b972-49b8d2540192
+2025-07-21 11:29:21,252 - INFO - werkzeug - 127.0.0.1 - - [21/Jul/2025 11:29:21] "GET /pixel HTTP/1.1" 200 -
+2025-07-21 11:29:21,254 - DEBUG - __main__ - Generated tracking pixel for email_id: 8652698c-09e1-4ee0-a9b4-0f987c0f2e83
+2025-07-21 11:29:21,254 - INFO - __main__ - Sending email to pusprajtripathi2@gmail.com with tracking ID cdc3c2c2-95ab-4246-b972-49b8d2540192, subject: How are you
+2025-07-21 11:29:21,256 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-21 11:29:21,256 - INFO - __main__ - Sending email to puspsiddhtripathi9005@gmail.com with tracking ID 8652698c-09e1-4ee0-a9b4-0f987c0f2e83, subject: How are you
+2025-07-21 11:29:21,257 - DEBUG - __main__ - Generated tracking pixel for email_id: 016c0a91-4fde-411e-b31b-c1f1ebdfff7c
+2025-07-21 11:29:21,258 - INFO - __main__ - Sending email to dheerajmo47@gmail.com with tracking ID 016c0a91-4fde-411e-b31b-c1f1ebdfff7c, subject: How are you
+2025-07-21 11:29:21,270 - DEBUG - __main__ - Inserted tracking record for email_id: cdc3c2c2-95ab-4246-b972-49b8d2540192
+2025-07-21 11:29:21,288 - DEBUG - __main__ - Inserted tracking record for email_id: 8652698c-09e1-4ee0-a9b4-0f987c0f2e83
+2025-07-21 11:29:21,303 - DEBUG - __main__ - Inserted tracking record for email_id: 016c0a91-4fde-411e-b31b-c1f1ebdfff7c
+2025-07-21 11:29:25,198 - INFO - __main__ - Successfully sent email to puspsiddhtripathi9005@gmail.com
+2025-07-21 11:29:25,710 - INFO - __main__ - Successfully sent email to pusprajtripathi2@gmail.com
+2025-07-21 11:29:25,714 - DEBUG - __main__ - Status updated: Total=3, Sent=1, Failed=0, Left=2
+2025-07-21 11:29:26,042 - INFO - __main__ - Successfully sent email to dheerajmo47@gmail.com
+2025-07-21 11:29:51,238 - INFO - __main__ - Waited 25.52 seconds before next email
+2025-07-21 11:29:51,239 - DEBUG - __main__ - Status updated: Total=3, Sent=2, Failed=0, Left=1
+2025-07-21 11:30:21,238 - INFO - __main__ - Waited 30.00 seconds before next email
+2025-07-21 11:30:21,239 - DEBUG - __main__ - Status updated: Total=3, Sent=3, Failed=0, Left=0
+2025-07-21 11:30:25,932 - DEBUG - __main__ - Tracking data loaded
+2025-07-21 11:31:49,284 - DEBUG - __main__ - Status updated: Total=3, Sent=0, Failed=0, Left=3
+2025-07-21 11:31:49,284 - DEBUG - __main__ - Loaded 3 valid emails from C:/Users/puspr/OneDrive/Documents/novanectar/emails.csv
+2025-07-21 11:31:51,625 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-21 11:31:51,628 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-21 11:31:51,629 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-21 11:31:51,632 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-21 11:31:51,633 - INFO - werkzeug - 127.0.0.1 - - [21/Jul/2025 11:31:51] "GET /pixel HTTP/1.1" 200 -
+2025-07-21 11:31:51,636 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-21 11:31:51,637 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-21 11:31:51,638 - DEBUG - __main__ - Generated tracking pixel for email_id: 1730f13d-6578-4018-9ed5-f813a6088801
+2025-07-21 11:31:51,640 - INFO - werkzeug - 127.0.0.1 - - [21/Jul/2025 11:31:51] "GET /pixel HTTP/1.1" 200 -
+2025-07-21 11:31:51,640 - INFO - __main__ - Sending email to pusprajtripathi2@gmail.com with tracking ID 1730f13d-6578-4018-9ed5-f813a6088801, subject: How are you
+2025-07-21 11:31:51,641 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-21 11:31:51,644 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-21 11:31:51,645 - INFO - werkzeug - 127.0.0.1 - - [21/Jul/2025 11:31:51] "GET /pixel HTTP/1.1" 200 -
+2025-07-21 11:31:51,647 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
+2025-07-21 11:31:51,648 - DEBUG - __main__ - Generated tracking pixel for email_id: c6a33f89-00cb-4e91-801b-31141a1e51fd
+2025-07-21 11:31:51,649 - INFO - __main__ - Sending email to puspsiddhtripathi9005@gmail.com with tracking ID c6a33f89-00cb-4e91-801b-31141a1e51fd, subject: How are you
+2025-07-21 11:31:51,650 - DEBUG - __main__ - Generated tracking pixel for email_id: 2b6c063e-7be3-4dfa-8c67-1d91efb7f20f
+2025-07-21 11:31:51,650 - INFO - __main__ - Sending email to dheerajm047@gmail.com with tracking ID 2b6c063e-7be3-4dfa-8c67-1d91efb7f20f, subject: How are you
+2025-07-21 11:31:51,660 - DEBUG - __main__ - Inserted tracking record for email_id: 1730f13d-6578-4018-9ed5-f813a6088801
+2025-07-21 11:31:51,672 - DEBUG - __main__ - Inserted tracking record for email_id: c6a33f89-00cb-4e91-801b-31141a1e51fd
+2025-07-21 11:31:51,689 - DEBUG - __main__ - Inserted tracking record for email_id: 2b6c063e-7be3-4dfa-8c67-1d91efb7f20f
+2025-07-21 11:31:55,516 - INFO - __main__ - Successfully sent email to pusprajtripathi2@gmail.com
+2025-07-21 11:31:55,519 - DEBUG - __main__ - Status updated: Total=3, Sent=1, Failed=0, Left=2
+2025-07-21 11:31:55,729 - INFO - __main__ - Successfully sent email to dheerajm047@gmail.com
+2025-07-21 11:31:55,933 - INFO - __main__ - Successfully sent email to puspsiddhtripathi9005@gmail.com
+2025-07-21 11:32:11,161 - DEBUG - __main__ - Tracking data loaded
+2025-07-21 11:32:21,627 - INFO - __main__ - Waited 26.10 seconds before next email
+2025-07-21 11:32:21,628 - DEBUG - __main__ - Status updated: Total=3, Sent=2, Failed=0, Left=1
+2025-07-21 11:32:51,628 - INFO - __main__ - Waited 30.00 seconds before next email
+2025-07-21 11:32:51,629 - DEBUG - __main__ - Status updated: Total=3, Sent=3, Failed=0, Left=0
+2025-07-21 11:33:05,914 - INFO - __main__ - Pixel hit received for email ID: 193fd9e1-5251-4ca2-ae51-3926615be516
+2025-07-21 11:33:05,930 - INFO - __main__ - Email with ID 193fd9e1-5251-4ca2-ae51-3926615be516 marked as opened at 2025-07-21T11:33:05.918589
+2025-07-21 11:33:05,932 - INFO - werkzeug - 127.0.0.1 - - [21/Jul/2025 11:33:05] "GET /pixel?id=193fd9e1-5251-4ca2-ae51-3926615be516 HTTP/1.1" 200 -
+2025-07-21 11:33:08,838 - INFO - __main__ - Pixel hit received for email ID: 2b6c063e-7be3-4dfa-8c67-1d91efb7f20f
+2025-07-21 11:33:08,856 - INFO - __main__ - Email with ID 2b6c063e-7be3-4dfa-8c67-1d91efb7f20f marked as opened at 2025-07-21T11:33:08.842017
+2025-07-21 11:33:08,858 - INFO - werkzeug - 127.0.0.1 - - [21/Jul/2025 11:33:08] "GET /pixel?id=2b6c063e-7be3-4dfa-8c67-1d91efb7f20f HTTP/1.1" 200 -
+2025-07-21 11:33:09,148 - INFO - werkzeug - 127.0.0.1 - - [21/Jul/2025 11:33:09] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-07-21 11:33:17,281 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:36:13,290 - INFO - __main__ - Pixel hit received for email ID: 2b6c063e-7be3-4dfa-8c67-1d91efb7f20f
+2025-07-21 11:36:13,302 - INFO - __main__ - Email with ID 2b6c063e-7be3-4dfa-8c67-1d91efb7f20f marked as opened at 2025-07-21T11:36:13.292655
+2025-07-21 11:36:13,304 - INFO - werkzeug - 127.0.0.1 - - [21/Jul/2025 11:36:13] "GET /pixel?id=2b6c063e-7be3-4dfa-8c67-1d91efb7f20f HTTP/1.1" 200 -
+2025-07-21 11:36:33,122 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:04,974 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:07,428 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:08,125 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:08,313 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:08,524 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:31,366 - INFO - __main__ - Pixel hit received for email ID: 2b6c063e-7be3-4dfa-8c67-1d91efb7f20f
+2025-07-21 11:37:31,377 - INFO - __main__ - Email with ID 2b6c063e-7be3-4dfa-8c67-1d91efb7f20f marked as opened at 2025-07-21T11:37:31.367832
+2025-07-21 11:37:31,378 - INFO - werkzeug - 127.0.0.1 - - [21/Jul/2025 11:37:31] "GET /pixel?id=2b6c063e-7be3-4dfa-8c67-1d91efb7f20f HTTP/1.1" 200 -
+2025-07-21 11:37:37,171 - DEBUG - __main__ - Tracking data loaded
+2025-07-21 11:37:39,779 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:40,599 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:40,789 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:40,978 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:41,154 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:41,327 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:41,507 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:41,666 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:41,861 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:42,036 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:42,224 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:42,418 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:42,600 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:42,774 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:42,947 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:37:43,166 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:38:46,456 - DEBUG - __main__ - Tracking data refreshed
+2025-07-21 11:51:22,582 - DEBUG - __main__ - Configuration loaded successfully
+2025-07-21 11:51:22,587 - DEBUG - __main__ - Tracking database initialized
+2025-07-21 11:51:22,592 - INFO - __main__ - Tracking server started on port 5000
+2025-07-21 11:51:22,600 - DEBUG - urllib3.connectionpool - Starting new HTTP connection (1): 127.0.0.1:5000
+2025-07-21 11:51:22,618 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.13:5000
+2025-07-21 11:51:22,618 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2025-07-21 11:51:23,106 - INFO - __main__ - Pixel hit received for email ID: None
+2025-07-21 11:51:23,108 - INFO - werkzeug - 127.0.0.1 - - [21/Jul/2025 11:51:23] "GET /pixel HTTP/1.1" 200 -
+2025-07-21 11:51:23,109 - DEBUG - urllib3.connectionpool - http://127.0.0.1:5000 "GET /pixel HTTP/1.1" 200 43
